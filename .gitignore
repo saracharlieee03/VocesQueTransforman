@@ -1,0 +1,46 @@
+# Carpetas que Unity genera solo (NO se suben)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+
+# Archivos de Visual Studio / Rider / VS Code
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Otros
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+.DS_Store
+Thumbs.db
+
+# La versión jugable va en la carpeta docs/ (esa SÍ se sube)
+
+# Personajes y animaciones de Mixamo: se usan en el juego,
+# pero la licencia de Adobe no permite compartir los archivos sueltos
+/Assets/Resources/Personajes/
+/Assets/Resources/Personajes.meta
+/Assets/Resources/Animaciones/
+/Assets/Resources/Animaciones.meta

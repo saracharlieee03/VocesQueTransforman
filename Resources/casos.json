@@ -1,0 +1,2354 @@
+{
+  "casos": [
+    {
+      "id": "cuidadores",
+      "nivel": 1,
+      "titulo": "Personas cuidadoras",
+      "numeroDecisiones": 4,
+      "area": "Gestión pública y política social",
+      "lugar": "Salón comunal · Caldas",
+      "colorPared": "#E8F0DC",
+      "objetos": [
+        "mesa",
+        "carteles"
+      ],
+      "aviso": "",
+      "introduccion": "Un programa para personas cuidadoras casi no llega al campo. Descubre por qué.",
+      "claves": [
+        "120 inscritos: solo 12 viven en veredas",
+        "Trámite por internet y en la alcaldía de 8 a 11 a. m.",
+        "Hay 2 salones y personal para 2 jornadas al mes"
+      ],
+      "objetivo": "Encontrar las barreras y diseñar jornadas que funcionen.",
+      "expediente": [
+        {
+          "titulo": "El programa",
+          "texto": "• Orientación, encuentros y apoyo en trámites\n• Inscripción por internet\n• Documentos en la alcaldía: martes o jueves, 8 a 11 a. m."
+        },
+        {
+          "titulo": "Datos y recursos",
+          "texto": "• 120 inscritos, 12 de veredas\n• No se sabe cuántas personas cuidan en el campo\n• 2 salones comunales: uno junto a la carretera, otro sin señal\n• Personal para 2 jornadas rurales al mes"
+        }
+      ],
+      "personajes": [
+        {
+          "id": "rosa",
+          "nombre": "Rosa",
+          "colorRopa": "#D17A22",
+          "colorPiel": "#C68B59",
+          "colorPelo": "#2B1B10",
+          "altura": 0.97,
+          "silla": 0,
+          "voz": "mujer",
+          "tono": -4,
+          "velocidad": 0
+        },
+        {
+          "id": "manuel",
+          "nombre": "Manuel",
+          "colorRopa": "#4D7EA8",
+          "colorPiel": "#B07850",
+          "colorPelo": "#3A3A3A",
+          "altura": 1.0,
+          "silla": 1,
+          "voz": "hombre",
+          "tono": -6,
+          "velocidad": 0
+        },
+        {
+          "id": "ana",
+          "nombre": "Ana",
+          "colorRopa": "#9B5DE5",
+          "colorPiel": "#E0AC69",
+          "colorPelo": "#5A3825",
+          "altura": 0.97,
+          "silla": 2,
+          "voz": "mujer",
+          "tono": -4,
+          "velocidad": -1
+        },
+        {
+          "id": "funcionario",
+          "nombre": "Funcionaria",
+          "colorRopa": "#264653",
+          "colorPiel": "#F1C27D",
+          "colorPelo": "#4A3020",
+          "altura": 1.0,
+          "silla": 3,
+          "voz": "mujer",
+          "tono": 0,
+          "velocidad": 1
+        }
+      ],
+      "pasos": [
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Salón comunal de una vereda de Caldas.",
+              "condicion": ""
+            },
+            {
+              "quien": "funcionario",
+              "texto": "Solo 12 de 120 inscritos son de veredas. Pensamos publicar más avisos en redes. ¿Usted qué opina?",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Un dato muestra qué pasa, no por qué. Antes de decidir, se escucha a quienes viven el problema.",
+          "personaje": "funcionario",
+          "titulo": "Leer los datos",
+          "pregunta": "¿Qué le respondes?",
+          "competencia": "Identificación de necesidades",
+          "pista": "Un dato bajo no dice por qué pasa algo.",
+          "opciones": [
+            {
+              "texto": "Primero escuchemos a quienes no se inscriben.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "Tiene sentido. Hoy vinieron tres personas cuidadoras; podemos escucharlas.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La alcaldía escucha primero a la comunidad.",
+              "explicacion": "Antes de actuar hay que entender por qué la gente no llega."
+            },
+            {
+              "texto": "Sí, más avisos ayudarán a que se enteren.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "Perfecto, preparo los avisos esta semana.",
+                  "condicion": ""
+                },
+                {
+                  "quien": "narrador",
+                  "texto": "Las personas de la vereda se miran entre sí. Varias no tienen señal en casa.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se publican avisos que mucha gente del campo no ve.",
+              "explicacion": "Difundir ayuda a enterarse, pero no quita las barreras para inscribirse."
+            },
+            {
+              "texto": "Tal vez en el campo no les interesa mucho.",
+              "puntos": 0,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "Puede ser. Entonces no vale la pena invertir más allá.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se descarta al campo sin evidencia.",
+              "explicacion": "Suponer desinterés oculta las barreras del propio programa."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "rosa",
+              "texto": "Gracias por preguntarnos. Casi nunca lo hacen.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Pasa un mes. Los avisos no traen inscripciones nuevas.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "funcionario",
+              "texto": "No funcionó. Mejor hablemos con la gente.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "La alcaldía casi cierra la línea rural.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "rosa",
+              "texto": "Nadie nos preguntó por qué no fuimos.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "rosa",
+              "texto": "Cuido a mi papá y vendo hortalizas los jueves. El martes el bus llega a las diez y mi cita era a las ocho y media.",
+              "condicion": ""
+            },
+            {
+              "quien": "rosa",
+              "texto": "Y cada viaje me cuesta 18.000 pesos.",
+              "condicion": ""
+            },
+            {
+              "quien": "manuel",
+              "texto": "Conocí el programa por un vecino. Empecé el formulario, pero se fue la señal y quedó a medias.",
+              "condicion": ""
+            },
+            {
+              "quien": "ana",
+              "texto": "Me inscribí con ayuda de mi hija, pero no fui a los encuentros: no tenía con quién dejar a mi esposo.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_no_baja",
+          "grupo": "alternativa_0_0",
+          "aprendizaje": "Las barreras pueden aparecer al enterarse, al inscribirse o al participar. Cada una pide una respuesta distinta.",
+          "personaje": "rosa",
+          "titulo": "Las barreras",
+          "pregunta": "¿Qué concluyes de lo que contaron?",
+          "competencia": "Escucha y comunicación",
+          "pista": "Fíjate en qué se detuvo cada persona.",
+          "opciones": [
+            {
+              "texto": "Les falta información sobre el programa.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "rosa",
+                  "texto": "Información sí tenemos. Lo que no tenemos es cómo llegar.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Rosa corrige la conclusión.",
+              "explicacion": "Cada persona tuvo una barrera distinta; no es falta de información."
+            },
+            {
+              "texto": "Cada quien tuvo una barrera distinta.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "ana",
+                  "texto": "Así es. Si alguien cuidara a mi esposo un rato, yo iría.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Las personas proponen soluciones.",
+              "explicacion": "Distinguir cada barrera permite dar respuestas precisas."
+            },
+            {
+              "texto": "El problema principal es el transporte.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "manuel",
+                  "texto": "El bus es un problema, pero a mí lo que me falló fue la señal.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se atiende una barrera y se olvidan otras.",
+              "explicacion": "El transporte pesa, pero no explica lo de Manuel ni lo de Ana."
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_baja",
+          "grupo": "alternativa_0_0",
+          "aprendizaje": "Cuando la comunidad se siente ignorada, reconocer el error es el primer paso para volver a trabajar juntos.",
+          "personaje": "rosa",
+          "titulo": "Recuperar la confianza",
+          "pregunta": "Rosa está molesta. ¿Qué haces?",
+          "competencia": "Escucha y comunicación",
+          "pista": "Reconocer un error también es parte del trabajo.",
+          "opciones": [
+            {
+              "texto": "Reconozco el error y les pido que me cuenten.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "rosa",
+                  "texto": "Bueno... le voy a contar lo que nos pasa.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La comunidad vuelve a hablar.",
+              "explicacion": "Reconocer el error y escuchar recupera la confianza."
+            },
+            {
+              "texto": "Les explico que la alcaldía tiene poca plata.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "rosa",
+                  "texto": "Eso siempre dicen.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La comunidad se siente poco escuchada.",
+              "explicacion": "Explicar límites es válido, pero primero hay que escuchar."
+            },
+            {
+              "texto": "Sigo con la reunión como estaba planeada.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "Rosa y Ana se van antes de terminar.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se pierde la voz de dos cuidadoras.",
+              "explicacion": "Ignorar el malestar cierra la participación."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "funcionario",
+              "texto": "La comunidad está participando más de lo que pensaba.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "funcionario",
+              "texto": "Creo que entendimos una parte del problema.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Solo Manuel se queda en la reunión.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "funcionario",
+              "texto": "Las juntas ofrecen dos salones: uno junto a la carretera y otro con poca señal. Tenemos personal para dos jornadas al mes.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Las soluciones se diseñan con la comunidad y responden a las barreras que ella identificó.",
+          "personaje": "funcionario",
+          "titulo": "Las jornadas",
+          "pregunta": "¿Cómo organizas las dos jornadas?",
+          "competencia": "Coordinación institucional",
+          "pista": "¿Quién debería decidir lugares y horarios?",
+          "opciones": [
+            {
+              "texto": "Las dos en el salón junto a la carretera.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "Es lo más práctico para nosotros.",
+                  "condicion": ""
+                },
+                {
+                  "quien": "manuel",
+                  "texto": "Para mi vereda queda igual de lejos.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Mejora una vereda; la otra sigue fuera.",
+              "explicacion": "Es un avance, pero deja fuera a quien más le cuesta llegar."
+            },
+            {
+              "texto": "Una en cada salón, con horario acordado.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "rosa",
+                  "texto": "Si es por la tarde, después del mercado, yo puedo ir.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Llegan personas que nunca habían podido.",
+              "explicacion": "Usar ambos salones y acordar horarios responde a las barreras."
+            },
+            {
+              "texto": "En la alcaldía, pero con más horarios.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "ana",
+                  "texto": "Igual tendría que dejar solo a mi esposo para viajar.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Casi nadie del campo llega.",
+              "explicacion": "Más horarios no sirven si el lugar sigue siendo la barrera."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "En la primera jornada llegan personas que nunca se habían inscrito.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Llega gente de una vereda. La otra sigue sin venir.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Las jornadas en la alcaldía casi no reciben gente del campo.",
+              "condicion": "prev_baja"
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Evaluar es medir cambios en las personas, no solo contar actividades realizadas.",
+          "personaje": "funcionario",
+          "titulo": "Evaluar",
+          "pregunta": "¿Cómo sabrás si funcionó?",
+          "competencia": "Seguimiento y evaluación",
+          "pista": "Contar actividades no es medir resultados.",
+          "opciones": [
+            {
+              "texto": "Contando cuántas jornadas se realizaron.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "Hicimos las cuatro previstas. Cumplimos.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se sabe que hubo jornadas, no si sirvieron.",
+              "explicacion": "Contar actividades mide lo hecho, no el acceso de la gente."
+            },
+            {
+              "texto": "Con una encuesta a quienes asistieron.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "La mayoría dijo estar satisfecha.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "No se sabe nada de quienes no llegaron.",
+              "explicacion": "La encuesta solo incluye a quienes pudieron asistir."
+            },
+            {
+              "texto": "Con datos por vereda y la voz de la gente.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "funcionario",
+                  "texto": "Con esos datos podemos decidir qué jornada mantener y cuál ajustar.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "El programa se ajusta con evidencia.",
+              "explicacion": "Datos por vereda y opinión de la comunidad permiten ajustar."
+            }
+          ]
+        }
+      ],
+      "planPregunta": "Elige 3 acciones para mejorar el programa.",
+      "planMaximo": 3,
+      "plan": [
+        {
+          "texto": "Jornadas con horario acordado en cada vereda",
+          "pertinente": true,
+          "explicacion": "Responde al bus y al horario."
+        },
+        {
+          "texto": "Solo más avisos en redes sociales",
+          "pertinente": false,
+          "explicacion": "Muchas personas no tienen señal."
+        },
+        {
+          "texto": "Inscripción en papel en el salón sin señal",
+          "pertinente": true,
+          "explicacion": "Responde a la barrera de Manuel."
+        },
+        {
+          "texto": "Cuidado de reemplazo durante los encuentros",
+          "pertinente": true,
+          "explicacion": "Responde a la barrera de Ana."
+        },
+        {
+          "texto": "Trámite solo martes y jueves en la alcaldía",
+          "pertinente": false,
+          "explicacion": "Es la barrera que dejó fuera a Rosa."
+        },
+        {
+          "texto": "Difundir con líderes y juntas comunales",
+          "pertinente": true,
+          "explicacion": "Llega a quien no usa internet."
+        }
+      ],
+      "cierreProtector": "Las jornadas se diseñaron con la comunidad. Rosa, Manuel y Ana lograron participar.",
+      "cierreParcial": "El programa mejoró, pero algunas barreras siguen sin respuesta.",
+      "cierreRiesgo": "El programa sigue igual. El campo sigue sin acceso."
+    },
+    {
+      "id": "elena",
+      "nivel": 2,
+      "titulo": "Elena y Joaquín",
+      "numeroDecisiones": 4,
+      "area": "Salud · Personas mayores",
+      "lugar": "Trabajo Social · Hospital · Villamaría",
+      "colorPared": "#E3F1EF",
+      "objetos": [
+        "camilla"
+      ],
+      "aviso": "Este caso incluye violencia contra una persona mayor. No se muestran imágenes de violencia. Puedes salir cuando quieras.",
+      "introduccion": "Elena, de 76 años, sale del hospital el viernes. ¿Es seguro que vuelva a casa?",
+      "claves": [
+        "Necesitará ayuda para moverse y comer",
+        "Joaquín, su esposo, no puede levantarla",
+        "Los hijos no contestan al hospital"
+      ],
+      "objetivo": "Proteger a Elena respetando sus decisiones.",
+      "expediente": [
+        {
+          "titulo": "Elena",
+          "texto": "• 76 años, complicación respiratoria\n• Alta prevista: viernes\n• Necesitará apoyo para moverse, comer y ir al control"
+        },
+        {
+          "titulo": "Su hogar",
+          "texto": "• Vive con Joaquín (80) y una hija\n• Los otros hijos no contestan\n• Un hijo escribió que sus padres «son una carga»\n• La pensión de Elena sostiene la casa"
+        }
+      ],
+      "personajes": [
+        {
+          "id": "elena",
+          "nombre": "Elena",
+          "colorRopa": "#8E6C8A",
+          "colorPiel": "#E0AC69",
+          "colorPelo": "#C9C9C9",
+          "altura": 0.95,
+          "silla": 1,
+          "voz": "mujer",
+          "tono": -8,
+          "velocidad": -2
+        },
+        {
+          "id": "joaquin",
+          "nombre": "Joaquín (por teléfono)",
+          "colorRopa": "#5B6B7A",
+          "colorPiel": "#D1A074",
+          "colorPelo": "#DADADA",
+          "altura": 1.0,
+          "silla": -1,
+          "voz": "hombre",
+          "tono": -18,
+          "velocidad": -2
+        }
+      ],
+      "pasos": [
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Oficina de Trabajo Social. Una enfermera acompaña a Elena.",
+              "condicion": ""
+            },
+            {
+              "quien": "elena",
+              "texto": "Me dicen que el viernes me voy... pero no sé cómo voy a hacer en la casa.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "La privacidad es una condición para que una persona mayor pueda contar situaciones de violencia.",
+          "personaje": "elena",
+          "titulo": "La entrevista",
+          "pregunta": "¿Cómo sigues la conversación?",
+          "competencia": "Escucha y comunicación",
+          "pista": "¿Hablaría Elena de su casa delante de otras personas?",
+          "opciones": [
+            {
+              "texto": "Pido hablar con Elena a solas, sin prisa.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "Gracias. Hay cosas que no he querido decir delante de nadie.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena empieza a confiar.",
+              "explicacion": "La privacidad permite contar lo que no se diría frente a otros."
+            },
+            {
+              "texto": "Sigo con la enfermera presente, por datos.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "En la casa estamos bien... supongo.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena evita hablar de su familia.",
+              "explicacion": "Los datos clínicos sirven, pero Elena necesita un espacio privado."
+            },
+            {
+              "texto": "Espero a que venga algún familiar suyo.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "Pasan dos días. Ningún hijo responde.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se pierde tiempo valioso.",
+              "explicacion": "Elena tiene derecho a ser escuchada en privado, sin esperar a otros."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "elena",
+              "texto": "Antes de venir, mi hija me gritó que mantenerme sale muy caro. Después me empujó.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "elena",
+              "texto": "Me da miedo quedarme sola con ella.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "elena",
+              "texto": "Quiero seguir manejando mi pensión y estar cerca de Joaquín. ¿Con quién va a compartir lo que le dije?",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Más tarde, una enfermera te cuenta que Elena lloró al hablar de su hija.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Llega el viernes sin un plan. Elena está nerviosa.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "elena",
+              "texto": "¿Ya me voy? ¿Y con quién?",
+              "condicion": "prev_baja"
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_alta",
+          "grupo": "alternativa_1_0",
+          "aprendizaje": "La persona mayor decide sobre su vida. Se le explica qué se hará con su información.",
+          "personaje": "elena",
+          "titulo": "Lo que contó",
+          "pregunta": "Elena pregunta con quién hablarás. ¿Qué dices?",
+          "competencia": "Respeto por la autonomía",
+          "pista": "La edad no le quita a Elena el derecho a decidir.",
+          "opciones": [
+            {
+              "texto": "Que hablaré con su hija para oírla también.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "No, por favor. Si ella se entera, va a ser peor.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena se asusta y se cierra.",
+              "explicacion": "Buscar a la posible agresora puede aumentar el riesgo."
+            },
+            {
+              "texto": "Con quién y para qué; los pasos los decide.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "Está bien. Lo que quiero es no volver a estar sola con ella.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena participa en cada decisión.",
+              "explicacion": "Explicar el uso de la información respeta su autonomía."
+            },
+            {
+              "texto": "Que el equipo va a decidir lo mejor.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "Yo todavía puedo decidir sobre mi vida, ¿sabe?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena se siente apartada.",
+              "explicacion": "Las decisiones se construyen con ella, no por ella."
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_no_alta",
+          "grupo": "alternativa_1_0",
+          "aprendizaje": "Ante señales de angustia o riesgo, se abre un espacio seguro para preguntar, sin presionar.",
+          "personaje": "elena",
+          "titulo": "Señales",
+          "pregunta": "Notas que algo le preocupa. ¿Qué haces?",
+          "competencia": "Reconocimiento de riesgos",
+          "pista": "Una señal de angustia merece una pregunta en privado.",
+          "opciones": [
+            {
+              "texto": "Le busco un espacio privado y le pregunto.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "No sé si debería decirle esto... mi hija me empujó antes de venir.",
+                  "condicion": ""
+                },
+                {
+                  "quien": "elena",
+                  "texto": "Quiero seguir manejando mi pensión y estar cerca de Joaquín.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena cuenta lo que pasa.",
+              "explicacion": "Ante señales de riesgo hay que abrir un espacio seguro."
+            },
+            {
+              "texto": "Le pregunto a la enfermera qué vio en ella.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "La enfermera no sabe más. Elena sigue callada.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La información queda incompleta.",
+              "explicacion": "Otros aportan, pero la voz de Elena es la clave."
+            },
+            {
+              "texto": "Sigo con los trámites del alta de Elena.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "Está bien... como ustedes digan.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "El riesgo queda oculto.",
+              "explicacion": "Ignorar las señales puede devolverla a un lugar inseguro."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Elena acepta que llames a su esposo.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Elena no sabe que vas a llamar a su casa.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Llamas a la casa. Contesta Joaquín.",
+              "condicion": ""
+            },
+            {
+              "quien": "joaquin",
+              "texto": "Yo la acompaño, pero no tengo fuerza para levantarla. Y aquí ya no hay comida preparada.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "En un hogar con dos personas mayores, cada una tiene necesidades propias que deben valorarse.",
+          "personaje": "joaquin",
+          "titulo": "Joaquín",
+          "pregunta": "¿Qué haces con lo que cuenta Joaquín?",
+          "competencia": "Identificación de necesidades",
+          "pista": "Joaquín también es una persona mayor.",
+          "opciones": [
+            {
+              "texto": "Le pido que aguante unos días más.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "joaquin",
+                  "texto": "Hago lo que puedo... pero ya no doy más.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Joaquín sigue solo y comiendo mal.",
+              "explicacion": "Él también necesita apoyo; no es solo un cuidador."
+            },
+            {
+              "texto": "Le pido a la vecina que lo visite.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "joaquin",
+                  "texto": "Ella es muy buena, pero también tiene sus cosas.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La ayuda es ocasional.",
+              "explicacion": "La vecina ayuda, pero no reemplaza un apoyo estable."
+            },
+            {
+              "texto": "Gestiono comida y salud para él.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "joaquin",
+                  "texto": "Gracias por preguntar cómo estoy yo.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Joaquín recibe apoyo propio.",
+              "explicacion": "Valorar sus necesidades protege a los dos."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Viernes. La hija escribe: «Trabajo todo el día. Mándenla en taxi, que allá está mi papá».",
+              "condicion": ""
+            },
+            {
+              "quien": "elena",
+              "texto": "Ya le conté todo. Confío en lo que decidamos.",
+              "condicion": "confianza_alta"
+            },
+            {
+              "quien": "elena",
+              "texto": "No sé qué va a pasar conmigo...",
+              "condicion": "confianza_baja"
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Un egreso es seguro solo cuando los apoyos están confirmados antes de salir.",
+          "personaje": "elena",
+          "titulo": "El alta",
+          "pregunta": "¿Qué haces con el alta de Elena?",
+          "competencia": "Reconocimiento de riesgos",
+          "pista": "¿Quién la va a cuidar al llegar?",
+          "opciones": [
+            {
+              "texto": "Acepto el taxi y la visito la otra semana.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "¿Y quién me va a ayudar a levantarme mientras tanto?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Los primeros días quedan sin apoyo.",
+              "explicacion": "El seguimiento llega tarde si no hay apoyos al salir."
+            },
+            {
+              "texto": "Espero apoyos seguros y activo protección.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "elena",
+                  "texto": "Me quedo más tranquila sabiendo que no voy a llegar sola.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Elena sale con apoyos y protección.",
+              "explicacion": "Sin apoyos confirmados, se buscan alternativas y se protege."
+            },
+            {
+              "texto": "Pido ambulancia y llamo a otro hijo.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "El hijo no contesta. Elena llega a casa y la hija no está.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "El traslado mejora; el riesgo sigue.",
+              "explicacion": "Mejorar el viaje no cambia lo que la espera en casa."
+            }
+          ]
+        }
+      ],
+      "planPregunta": "Elige 3 acciones para el egreso de Elena.",
+      "planMaximo": 3,
+      "plan": [
+        {
+          "texto": "Activar protección, con su consentimiento",
+          "pertinente": true,
+          "explicacion": "Hay indicios de violencia."
+        },
+        {
+          "texto": "Que la hija maneje la pensión de Elena",
+          "pertinente": false,
+          "explicacion": "Elena quiere decidir sobre su dinero."
+        },
+        {
+          "texto": "Coordinar cuidados y control con salud",
+          "pertinente": true,
+          "explicacion": "El alta necesita apoyos concretos."
+        },
+        {
+          "texto": "Revisar con Elena el presupuesto de la casa",
+          "pertinente": true,
+          "explicacion": "Muestra si decide libremente."
+        },
+        {
+          "texto": "Gestionar comida y seguimiento a Joaquín",
+          "pertinente": true,
+          "explicacion": "Sus necesidades no pueden esperar."
+        },
+        {
+          "texto": "Esperar a que los hijos respondan",
+          "pertinente": false,
+          "explicacion": "Deja a ambos sin apoyo."
+        }
+      ],
+      "cierreProtector": "Elena salió con apoyos y protección. Joaquín recibió atención propia.",
+      "cierreParcial": "Elena recibió apoyos, pero quedaron riesgos sin resolver.",
+      "cierreRiesgo": "Elena volvió a una casa sin apoyos y con riesgo."
+    },
+    {
+      "id": "marta",
+      "nivel": 3,
+      "titulo": "Marta y su familia",
+      "numeroDecisiones": 4,
+      "area": "Víctimas · Desplazamiento forzado",
+      "lugar": "Oficina de atención · Montería",
+      "colorPared": "#F3E6CF",
+      "objetos": [
+        "mapa"
+      ],
+      "aviso": "Este caso trata sobre desplazamiento forzado. No se muestran imágenes de violencia. Puedes salir cuando quieras.",
+      "introduccion": "Marta llegó desplazada a Montería con sus hijos y su padre. El alojamiento termina el domingo.",
+      "claves": [
+        "Duermen donde una prima hasta el domingo",
+        "Faltan documentos y certificados escolares",
+        "Marta teme que sepan dónde están"
+      ],
+      "objetivo": "Atender lo urgente sin exponer a la familia.",
+      "expediente": [
+        {
+          "titulo": "La familia",
+          "texto": "• Marta (39), Lucía (15), Andrés (9) y don Rafael (71)\n• Salieron del sur de Córdoba por amenazas\n• Dejaron casa, cultivos y documentos"
+        },
+        {
+          "titulo": "Hoy",
+          "texto": "• Alojamiento solo hasta el domingo\n• El colegio pide certificados\n• Don Rafael debe retomar sus controles\n• Una lideresa ofrece ayuda vecinal"
+        }
+      ],
+      "personajes": [
+        {
+          "id": "marta",
+          "nombre": "Marta",
+          "colorRopa": "#B5651D",
+          "colorPiel": "#8D5524",
+          "colorPelo": "#1A120B",
+          "altura": 1.0,
+          "silla": 1,
+          "voz": "mujer",
+          "tono": 0,
+          "velocidad": 0
+        },
+        {
+          "id": "lucia",
+          "nombre": "Lucía",
+          "colorRopa": "#E9C46A",
+          "colorPiel": "#8D5524",
+          "colorPelo": "#1A120B",
+          "altura": 0.88,
+          "silla": 0,
+          "voz": "mujer",
+          "tono": 14,
+          "velocidad": 0
+        },
+        {
+          "id": "andres",
+          "nombre": "Andrés",
+          "colorRopa": "#2A9D8F",
+          "colorPiel": "#8D5524",
+          "colorPelo": "#1A120B",
+          "altura": 0.72,
+          "silla": 2,
+          "voz": "hombre",
+          "tono": 28,
+          "velocidad": 1
+        },
+        {
+          "id": "rafael",
+          "nombre": "Don Rafael",
+          "colorRopa": "#6D597A",
+          "colorPiel": "#7A4A24",
+          "colorPelo": "#D9D9D9",
+          "altura": 0.98,
+          "silla": 3,
+          "voz": "hombre",
+          "tono": -18,
+          "velocidad": -2
+        },
+        {
+          "id": "lideresa",
+          "nombre": "Lideresa (por teléfono)",
+          "colorRopa": "#000000",
+          "colorPiel": "#000000",
+          "colorPelo": "#000000",
+          "altura": 1.0,
+          "silla": -1,
+          "voz": "mujer",
+          "tono": -2,
+          "velocidad": 1
+        }
+      ],
+      "pasos": [
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Oficina de atención en Montería. Viernes.",
+              "condicion": ""
+            },
+            {
+              "quien": "marta",
+              "texto": "Nos amenazaron y salimos con lo que teníamos puesto. Mi prima nos recibe solo hasta el domingo.",
+              "condicion": ""
+            },
+            {
+              "quien": "marta",
+              "texto": "Yo quiero decidir con ustedes cada paso.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "En una emergencia se atiende primero la seguridad, el techo, la comida y la salud.",
+          "personaje": "marta",
+          "titulo": "Prioridades",
+          "pregunta": "¿Por dónde empiezas?",
+          "competencia": "Identificación de necesidades",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Por la matrícula de Lucía y de Andrés hoy.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "Sí, pero... ¿y el domingo dónde vamos a dormir?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Lo urgente queda sin resolver.",
+              "explicacion": "La educación importa, pero dormir y comer no pueden esperar."
+            },
+            {
+              "texto": "Por registrar con detalle lo que vivieron.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "¿Otra vez tengo que contar todo? Los niños están escuchando.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La familia revive lo ocurrido.",
+              "explicacion": "Pedir el relato completo sin necesidad revictimiza."
+            },
+            {
+              "texto": "Por dónde dormirán y la salud del abuelo.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "Eso es lo que más me angustia. Gracias.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Marta ordena las prioridades contigo.",
+              "explicacion": "Lo urgente va primero y se decide con la familia."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "rafael",
+              "texto": "Me cuesta caminar y tengo que volver a mis controles.",
+              "condicion": "prev_no_baja"
+            },
+            {
+              "quien": "andres",
+              "texto": "Yo quiero volver a estudiar.",
+              "condicion": "prev_no_baja"
+            },
+            {
+              "quien": "narrador",
+              "texto": "La matrícula avanza, pero nadie sabe dónde dormirán.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Andrés se pone a llorar. Marta deja de hablar.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "lucia",
+              "texto": "Si mi mamá trabaja, yo me quedo cuidando a mi abuelo. Vuelvo al colegio después.",
+              "condicion": "prev_no_baja"
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_no_baja",
+          "grupo": "alternativa_2_0",
+          "aprendizaje": "El cuidado de un familiar no debe recaer en una adolescente a costa de su educación.",
+          "personaje": "lucia",
+          "titulo": "Lucía",
+          "pregunta": "¿Qué le respondes a Lucía?",
+          "competencia": "Respeto por la autonomía",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Que está bien, solo por unas semanas.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "lucia",
+                  "texto": "Bueno... igual ya estoy atrasada.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Su regreso al colegio se aplaza.",
+              "explicacion": "Lo temporal suele volverse permanente para Lucía."
+            },
+            {
+              "texto": "Que buscaremos quién cuide al abuelo.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "lucia",
+                  "texto": "¿De verdad puedo volver? Pensé que no se podía.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Lucía podrá estudiar.",
+              "explicacion": "Buscar apoyo para el cuidado protege su derecho a estudiar."
+            },
+            {
+              "texto": "Que su mamá podría cambiar sus turnos.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "Si no trabajo, no comemos.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Marta queda con una carga imposible.",
+              "explicacion": "Pasarle todo a Marta no es viable sin apoyos."
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_baja",
+          "grupo": "alternativa_2_0",
+          "aprendizaje": "Pedir el relato completo sin necesidad revictimiza. Solo se pide lo indispensable.",
+          "personaje": "marta",
+          "titulo": "Recuperar la calma",
+          "pregunta": "La familia se cerró. ¿Qué haces?",
+          "competencia": "Escucha y comunicación",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Me disculpo y pregunto qué necesitan hoy.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "Necesitamos dónde dormir. Eso primero.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Marta vuelve a hablar.",
+              "explicacion": "Reconocer el error y volver a lo urgente recupera la confianza."
+            },
+            {
+              "texto": "Explico que el registro es necesario.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "Está bien... pero no delante de ellos.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Marta accede, pero incómoda.",
+              "explicacion": "Solo se pide lo necesario, sin exigir el relato completo."
+            },
+            {
+              "texto": "Sigo con el formulario hasta terminarlo.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "Marta responde con monosílabos.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La familia se cierra más.",
+              "explicacion": "Insistir revictimiza y rompe la confianza."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "marta",
+              "texto": "Le confieso algo: me da miedo llamar a la vereda por los certificados.",
+              "condicion": "confianza_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Marta responde con pocas palabras. No quiere hablar de la vereda.",
+              "condicion": "confianza_baja"
+            },
+            {
+              "quien": "lucia",
+              "texto": "¿En el colegio vamos a tener que contar por qué llegamos?",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "La falta de papeles no debe impedir el acceso a derechos como la educación.",
+          "personaje": "marta",
+          "titulo": "Documentos",
+          "pregunta": "Faltan certificados. ¿Qué propones?",
+          "competencia": "Coordinación institucional",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Que Marta llame a la vereda a pedirlos.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "¿Y si alguien averigua dónde estamos?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Marta teme por su seguridad.",
+              "explicacion": "Exponer su ubicación puede poner en riesgo a la familia."
+            },
+            {
+              "texto": "Esperar los papeles antes de matricular.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "andres",
+                  "texto": "¿Entonces todavía no voy a estudiar?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Los niños siguen sin estudiar.",
+              "explicacion": "Esperar retrasa un derecho; hay otras formas de ingreso."
+            },
+            {
+              "texto": "Gestionar el ingreso mientras llegan.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "lucia",
+                  "texto": "¿Y nadie nos va a preguntar por qué llegamos?",
+                  "condicion": ""
+                },
+                {
+                  "quien": "jugador",
+                  "texto": "Vamos a acordar con el colegio que no tengan que contarlo.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Los niños estudian sin exponerse.",
+              "explicacion": "Sin documentos también se puede estudiar, protegiendo su historia."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Lucía y Andrés tendrán cupo el lunes.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Llama la lideresa del barrio.",
+              "condicion": ""
+            },
+            {
+              "quien": "lideresa",
+              "texto": "Les damos mercado y útiles. Solo necesito que Marta cuente en el grupo de WhatsApp de dónde viene.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "La familia decide qué contar. La ayuda no se condiciona a exponer su historia.",
+          "personaje": "marta",
+          "titulo": "Red vecinal",
+          "pregunta": "¿Qué le respondes a la lideresa?",
+          "competencia": "Consideraciones éticas",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Que la familia no recibirá esa ayuda.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "marta",
+                  "texto": "Pero nos hace falta el mercado...",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La familia pierde un apoyo.",
+              "explicacion": "Se puede recibir ayuda sin exponer la historia."
+            },
+            {
+              "texto": "Que sí, pero que nadie lo reenvíe.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "lideresa",
+                  "texto": "Claro, aunque en el grupo hay como cien personas.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La historia circula por el barrio.",
+              "explicacion": "Limitar la difusión no basta: Marta decide qué contar."
+            },
+            {
+              "texto": "Que la ayuda no dependa de contar nada.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "lideresa",
+                  "texto": "Tiene razón. Lo podemos hacer así con todas las familias que lleguen.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "La red ayuda sin exponer a nadie.",
+              "explicacion": "La ayuda no debe exigir que la familia cuente su historia."
+            }
+          ]
+        }
+      ],
+      "planPregunta": "Elige 3 acciones para la familia de Marta.",
+      "planMaximo": 3,
+      "plan": [
+        {
+          "texto": "Orientar la declaración ante la Personería",
+          "pertinente": true,
+          "explicacion": "Abre la atención como víctima."
+        },
+        {
+          "texto": "Que repitan su relato en cada lugar",
+          "pertinente": false,
+          "explicacion": "Revictimiza a la familia."
+        },
+        {
+          "texto": "Buscar alojamiento desde el domingo",
+          "pertinente": true,
+          "explicacion": "Es lo más urgente."
+        },
+        {
+          "texto": "Salud y cuidado para don Rafael",
+          "pertinente": true,
+          "explicacion": "Libera a Lucía para estudiar."
+        },
+        {
+          "texto": "Publicar el caso en redes del barrio",
+          "pertinente": false,
+          "explicacion": "Expone a la familia."
+        },
+        {
+          "texto": "Matrícula sin que cuenten su historia",
+          "pertinente": true,
+          "explicacion": "Protege su educación y su privacidad."
+        }
+      ],
+      "cierreProtector": "La familia tiene dónde quedarse, el abuelo retomó sus controles y los niños estudiarán.",
+      "cierreParcial": "Hubo apoyos, pero quedaron riesgos o necesidades urgentes.",
+      "cierreRiesgo": "La familia quedó expuesta o sin resolver lo urgente."
+    },
+    {
+      "id": "sara",
+      "nivel": 4,
+      "titulo": "Sara y Julián",
+      "numeroDecisiones": 4,
+      "area": "Adolescentes · Salud sexual y reproductiva",
+      "lugar": "Orientación escolar · Manizales",
+      "colorPared": "#F1ECE2",
+      "objetos": [
+        "carteles"
+      ],
+      "aviso": "Este caso trata sobre embarazo adolescente. No se muestran imágenes de violencia. Puedes salir cuando quieras.",
+      "introduccion": "Sara (16) y Julián (17) llegan a orientación. La prueba de embarazo de Sara salió positiva.",
+      "claves": [
+        "Julián quiere comprar una pastilla por redes",
+        "El vendedor pide pago y el documento de Sara",
+        "Sara quiere hablar con salud antes de decidir"
+      ],
+      "objetivo": "Que Sara decida informada, en privado y sin presión.",
+      "expediente": [
+        {
+          "titulo": "Situación",
+          "texto": "• Prueba casera positiva\n• Oferta por redes: pago y foto del documento\n• Sara no ha tomado nada"
+        },
+        {
+          "titulo": "Sara y Julián",
+          "texto": "• Sara: le cuesta hablar de esto en casa\n• Teme que su tía le cuente a su mamá\n• Julián: teme dejar el colegio para trabajar"
+        }
+      ],
+      "personajes": [
+        {
+          "id": "sara",
+          "nombre": "Sara",
+          "colorRopa": "#C0587E",
+          "colorPiel": "#F1C27D",
+          "colorPelo": "#3B2314",
+          "altura": 0.88,
+          "silla": 0,
+          "voz": "mujer",
+          "tono": 10,
+          "velocidad": 0
+        },
+        {
+          "id": "julian",
+          "nombre": "Julián",
+          "colorRopa": "#3F7D5C",
+          "colorPiel": "#A86B3C",
+          "colorPelo": "#1A120B",
+          "altura": 0.92,
+          "silla": 2,
+          "voz": "hombre",
+          "tono": 6,
+          "velocidad": 1
+        }
+      ],
+      "pasos": [
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Orientación escolar, colegio en Manizales.",
+              "condicion": ""
+            },
+            {
+              "quien": "sara",
+              "texto": "Tengo un retraso y la prueba salió positiva.",
+              "condicion": ""
+            },
+            {
+              "quien": "julian",
+              "texto": "Un compañero consigue la pastilla por redes. Yo tengo ahorros. Resolvámoslo hoy.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Ante un riesgo para la salud, se informa con claridad y sin juzgar.",
+          "personaje": "julian",
+          "titulo": "La oferta",
+          "pregunta": "¿Qué le dices a Julián?",
+          "competencia": "Reconocimiento de riesgos",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Que esperen antes de comprar cualquier cosa.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "julian",
+                  "texto": "Bueno... pero el vendedor dijo que era hoy o nunca.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Julián sigue en contacto con el vendedor.",
+              "explicacion": "Pedir que esperen ayuda, pero sin explicar el riesgo no basta."
+            },
+            {
+              "texto": "Que eso es delito y que debes reportarlo.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "julian",
+                  "texto": "¿Me va a denunciar? Mejor no hubiéramos venido.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Julián se va molesto.",
+              "explicacion": "Amenazar rompe la confianza y no informa del riesgo."
+            },
+            {
+              "texto": "Los riesgos del vendedor y del documento.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "julian",
+                  "texto": "No había pensado en lo del documento...",
+                  "condicion": ""
+                },
+                {
+                  "quien": "sara",
+                  "texto": "Yo prefiero hablar primero con alguien de salud.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Julián lo piensa mejor.",
+              "explicacion": "Informar sin juzgar protege la salud y los datos de Sara."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Julián revisa el celular. Sigue escribiéndose con el vendedor.",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Julián sale molesto. Sara se queda sola y asustada.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Pides hablar con Sara a solas.",
+              "condicion": ""
+            },
+            {
+              "quien": "sara",
+              "texto": "Julián me está apurando. Yo quiero que alguien de salud me explique.",
+              "condicion": ""
+            },
+            {
+              "quien": "sara",
+              "texto": "¿Usted le va a contar a mi mamá?",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "La confidencialidad tiene límites, y se explican con honestidad desde el principio.",
+          "personaje": "sara",
+          "titulo": "Privacidad",
+          "pregunta": "¿Qué le respondes a Sara?",
+          "competencia": "Consideraciones éticas",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "«Es privado, pero cuéntale hoy a tu mamá.»",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "No estoy lista para eso...",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara se siente presionada.",
+              "explicacion": "Respetar la privacidad incluye respetar su ritmo."
+            },
+            {
+              "texto": "«Es privado, salvo que corras un riesgo.»",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "Bueno. Entonces sí quiero ir a la consulta.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara se siente segura.",
+              "explicacion": "Explicar los límites con honestidad genera confianza."
+            },
+            {
+              "texto": "«Te prometo que nadie se va a enterar.»",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "¿Nadie? ¿Ni aunque pase algo?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara duda de lo que pasará.",
+              "explicacion": "No se puede prometer secreto absoluto."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "sara",
+              "texto": "También me da miedo cómo reaccionen en mi casa.",
+              "condicion": "confianza_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Sara mira el reloj. Parece querer irse pronto.",
+              "condicion": "confianza_baja"
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "confianza_alta",
+          "grupo": "alternativa_3_0",
+          "aprendizaje": "Acompañar es facilitar el acceso a salud cuidando la privacidad y las decisiones de la adolescente.",
+          "personaje": "sara",
+          "titulo": "La consulta",
+          "pregunta": "¿Cómo organizas la consulta?",
+          "competencia": "Coordinación institucional",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Le doy el número para que ella llame.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "Listo... aunque no sé qué decir cuando llame.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara aplaza la llamada.",
+              "explicacion": "Respeta su ritmo, pero la deja sola en el trámite."
+            },
+            {
+              "texto": "Pido la cita y que vaya con su tía.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "Mi tía le va a contar a mi mamá...",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara duda de ir.",
+              "explicacion": "Sara pidió privacidad: ella elige quién la acompaña."
+            },
+            {
+              "texto": "Pedimos una cita privada ahora mismo.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "Me sirve que me escriban al correo, no al celular.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara tiene cita y un contacto seguro.",
+              "explicacion": "Acompañar y cuidar su privacidad le permite decidir."
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "confianza_baja",
+          "grupo": "alternativa_3_0",
+          "aprendizaje": "Si alguien no está listo, se respeta su ritmo y se deja la puerta abierta.",
+          "personaje": "sara",
+          "titulo": "Sara se aleja",
+          "pregunta": "Sara quiere irse ya. ¿Qué haces?",
+          "competencia": "Escucha y comunicación",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Le digo cómo encontrarme si quiere volver.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "Gracias. Tal vez vuelva mañana.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara sabe que puede volver.",
+              "explicacion": "Dejar la puerta abierta respeta su ritmo y protege el vínculo."
+            },
+            {
+              "texto": "Le insisto en que pida la cita ya mismo.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "Ya le dije que lo voy a pensar.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Sara se siente presionada.",
+              "explicacion": "Insistir puede alejarla del apoyo."
+            },
+            {
+              "texto": "Llamo a su casa para que la recojan.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "sara",
+                  "texto": "¡No! ¿Por qué hizo eso?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se rompe la confidencialidad.",
+              "explicacion": "Avisar a la familia sin un riesgo grave vulnera su intimidad."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Sara ya tiene cita en salud.",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Sara no volvió a contestar los mensajes.",
+              "condicion": "prev_baja"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Hablas con Julián a solas.",
+              "condicion": ""
+            },
+            {
+              "quien": "julian",
+              "texto": "Si esto sigue, voy a tener que trabajar más. No quiero dejar el colegio.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "La pareja también necesita orientación para acompañar sin presionar.",
+          "personaje": "julian",
+          "titulo": "Julián",
+          "pregunta": "¿Cómo acompañas a Julián?",
+          "competencia": "Escucha y comunicación",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Le aclaro que decide Sara; le doy becas.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "julian",
+                  "texto": "Ok... gracias.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Su miedo queda sin escuchar.",
+              "explicacion": "Orientar sirve, pero también hay que escucharlo."
+            },
+            {
+              "texto": "Escucho su miedo; hablamos de no presionar.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "julian",
+                  "texto": "Creo que la estaba presionando sin darme cuenta.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Julián aprende a acompañar.",
+              "explicacion": "Él también necesita apoyo para acompañar con respeto."
+            },
+            {
+              "texto": "Que hable con Sara hoy y decidan pronto.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "julian",
+                  "texto": "Sí, mejor salir de esto ya.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Julián vuelve a apurar a Sara.",
+              "explicacion": "Apurar la decisión aumenta la presión sobre Sara."
+            }
+          ]
+        }
+      ],
+      "planPregunta": "Elige 3 acciones para Sara y Julián.",
+      "planMaximo": 3,
+      "plan": [
+        {
+          "texto": "Consulta privada de salud para Sara",
+          "pertinente": true,
+          "explicacion": "Sara pidió información de salud."
+        },
+        {
+          "texto": "Avisar a los docentes sobre Sara",
+          "pertinente": false,
+          "explicacion": "Expone su situación."
+        },
+        {
+          "texto": "Acordar con Sara un contacto seguro",
+          "pertinente": true,
+          "explicacion": "Protege su privacidad."
+        },
+        {
+          "texto": "Preguntarle si se siente presionada",
+          "pertinente": true,
+          "explicacion": "Muestra si decide libremente."
+        },
+        {
+          "texto": "Pedir que sancionen a Julián",
+          "pertinente": false,
+          "explicacion": "No responde a su miedo."
+        },
+        {
+          "texto": "Orientar a Julián para seguir estudiando",
+          "pertinente": true,
+          "explicacion": "Responde a su temor."
+        }
+      ],
+      "cierreProtector": "Sara tiene cita en salud y decide sin presión. Julián recibió orientación.",
+      "cierreParcial": "Sara recibió apoyo, pero quedaron dudas sobre su privacidad.",
+      "cierreRiesgo": "Sara quedó expuesta a riesgos o a que otros decidan por ella."
+    },
+    {
+      "id": "samuel",
+      "nivel": 5,
+      "titulo": "Samuel",
+      "numeroDecisiones": 4,
+      "area": "Niñez y adolescencia · Trabajo Social educativo",
+      "lugar": "Orientación escolar · Manizales",
+      "colorPared": "#E6EEF2",
+      "objetos": [
+        "pizarra",
+        "carteles"
+      ],
+      "aviso": "Este caso trata sobre abuso sexual infantil y autolesiones. No se muestran imágenes de violencia. Puedes salir cuando quieras.",
+      "introduccion": "Samuel, de 13 años, llega por tareas sin entregar. Lo que cuente lo cambia todo.",
+      "claves": [
+        "Se burlan de él en el chat del curso",
+        "Su mamá trabaja hasta tarde",
+        "Falta una hora para la salida"
+      ],
+      "objetivo": "Escuchar a Samuel y protegerlo hoy mismo.",
+      "expediente": [
+        {
+          "titulo": "Samuel",
+          "texto": "• 13 años, séptimo grado\n• 5 tareas sin entregar y faltas los lunes\n• Un solo celular en la casa"
+        },
+        {
+          "titulo": "Familia y colegio",
+          "texto": "• Vive con su mamá, su padrastro, 2 hermanos y su abuela\n• La mamá no pudo ir a 2 citas por su trabajo\n• Burlas en el chat; su hermanastro también las sufre"
+        }
+      ],
+      "personajes": [
+        {
+          "id": "samuel",
+          "nombre": "Samuel",
+          "colorRopa": "#4A6FA5",
+          "colorPiel": "#C68B59",
+          "colorPelo": "#2B1B10",
+          "altura": 0.82,
+          "silla": 1,
+          "voz": "hombre",
+          "tono": 22,
+          "velocidad": 0
+        }
+      ],
+      "pasos": [
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "narrador",
+              "texto": "Oficina de orientación.",
+              "condicion": ""
+            },
+            {
+              "quien": "jugador",
+              "texto": "Hola, Samuel. Quiero entender cómo te va.",
+              "condicion": ""
+            },
+            {
+              "quien": "samuel",
+              "texto": "Más o menos. En la casa hay un solo celular y no alcanzo a ver las tareas.",
+              "condicion": ""
+            },
+            {
+              "quien": "samuel",
+              "texto": "Y unos del salón suben fotos mías al chat para burlarse.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Ante el acoso se valida a quien lo vive y la institución asume su responsabilidad.",
+          "personaje": "samuel",
+          "titulo": "El acoso",
+          "pregunta": "¿Qué le respondes a Samuel?",
+          "competencia": "Escucha y comunicación",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Que salga del chat del curso un tiempo.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "O sea que me toca esconderme a mí.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel siente que la culpa es suya.",
+              "explicacion": "Esconderse le pasa a él la responsabilidad; el colegio debe actuar."
+            },
+            {
+              "texto": "Que hoy mismo citarás a esos compañeros.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "No... si saben que hablé, va a ser peor.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel teme represalias.",
+              "explicacion": "Actuar sí, pero con un plan acordado con él y el colegio."
+            },
+            {
+              "texto": "Que no es su culpa y el colegio actuará.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "A mi hermanastro también lo molestan en el recreo.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel gana confianza.",
+              "explicacion": "Validar sin culpar abre la puerta a que cuente más."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "samuel",
+              "texto": "¿Le puedo contar otra cosa? Pero... ¿quién se va a enterar?",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "samuel",
+              "texto": "Hay otra cosa, pero no sé si contarla. ¿Quién se va a enterar?",
+              "condicion": "prev_media"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Samuel se queda callado. Mira hacia la puerta.",
+              "condicion": "prev_baja"
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_no_baja",
+          "grupo": "alternativa_4_0",
+          "aprendizaje": "A un niño se le explica con honestidad que, si está en riesgo, se avisará a quien pueda protegerlo.",
+          "personaje": "samuel",
+          "titulo": "Confidencialidad",
+          "pregunta": "¿Qué le respondes?",
+          "competencia": "Consideraciones éticas",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "«Si corres riesgo, aviso a quien te cuide.»",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "Bueno... se lo voy a contar.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel decide hablar.",
+              "explicacion": "Ser honesto sobre los límites protege la confianza."
+            },
+            {
+              "texto": "«Queda entre los dos, salvo con tu mamá.»",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "¿A mi mamá? Ella no me va a creer.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel habla con miedo.",
+              "explicacion": "El límite no es la familia, sino quienes pueden protegerlo."
+            },
+            {
+              "texto": "«Cuéntame y después vemos a quién decir.»",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "¿Y si después todos se enteran?",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel duda.",
+              "explicacion": "Tiene derecho a saber qué pasará con lo que cuente."
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "prev_baja",
+          "grupo": "alternativa_4_0",
+          "aprendizaje": "Un espacio seguro y sin presión permite que un niño cuente lo que le pasa.",
+          "personaje": "samuel",
+          "titulo": "El silencio",
+          "pregunta": "Samuel se cerró. ¿Qué haces?",
+          "competencia": "Escucha y comunicación",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Le digo que puede contarme lo que quiera.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "Hay algo más... pasa en mi casa.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel vuelve a confiar.",
+              "explicacion": "Un espacio seguro y sin presión permite que hable."
+            },
+            {
+              "texto": "Le pregunto directamente qué le pasa.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "Nada. Ya me quiero ir.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel se cierra más.",
+              "explicacion": "La presión directa puede cerrar la conversación."
+            },
+            {
+              "texto": "Lo dejo ir a clase y lo cito otro día.",
+              "puntos": 3,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "Samuel sale sin decir nada más.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Se pierde la oportunidad de protegerlo.",
+              "explicacion": "Ante señales de malestar no conviene posponer."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "samuel",
+              "texto": "Mi padrastro me ha tocado de forma sexual cuando quedamos solos en la casa.",
+              "condicion": "confianza_alta"
+            },
+            {
+              "quien": "samuel",
+              "texto": "Hoy él va a estar allá. Y anoche me volví a cortar los brazos.",
+              "condicion": "confianza_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Antes de irse, Samuel te entrega una nota.",
+              "condicion": "confianza_baja"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Dice: «Mi padrastro me toca cuando estamos solos. Anoche me corté».",
+              "condicion": "confianza_baja"
+            },
+            {
+              "quien": "narrador",
+              "texto": "No sabes si sus heridas necesitan atención ni si ha pensado en hacerse más daño.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Ante una revelación de abuso se cree, no se culpa, no se interroga y se registra lo dicho.",
+          "personaje": "samuel",
+          "titulo": "La revelación",
+          "pregunta": "¿Cómo respondes a Samuel?",
+          "competencia": "Escucha y comunicación",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Le creo y le pregunto fechas y lugares.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "No me acuerdo bien... no quiero pensar en eso.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel se angustia.",
+              "explicacion": "Precisar hechos le toca a la autoridad; preguntar revictimiza."
+            },
+            {
+              "texto": "Le creo y anoto lo que dijo, tal cual.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "Pensé que nadie me iba a creer.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel se siente creído.",
+              "explicacion": "Creer y registrar sus palabras evita que repita el relato."
+            },
+            {
+              "texto": "Le creo y llamo a su mamá para apoyarlo.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "¡No! Ella se lo va a contar a él.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel teme que el padrastro se entere.",
+              "explicacion": "Avisar a la familia antes de proteger aumenta el riesgo."
+            }
+          ]
+        },
+        {
+          "tipo": "dialogo",
+          "condicion": "",
+          "lineas": [
+            {
+              "quien": "samuel",
+              "texto": "¿Qué va a pasar ahora?",
+              "condicion": "prev_alta"
+            },
+            {
+              "quien": "narrador",
+              "texto": "Falta una hora para la salida. La abuela cree que el padrastro recogerá a Samuel.",
+              "condicion": ""
+            }
+          ]
+        },
+        {
+          "tipo": "decision",
+          "condicion": "",
+          "grupo": "",
+          "aprendizaje": "Con riesgo inmediato, la protección y la atención en salud se activan el mismo día.",
+          "personaje": "samuel",
+          "titulo": "Seguridad hoy",
+          "pregunta": "¿Qué haces antes de la salida?",
+          "competencia": "Reconocimiento de riesgos",
+          "pista": "",
+          "opciones": [
+            {
+              "texto": "Activo la ruta y lo dejo volver a clase.",
+              "puntos": 5,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "Samuel pasa la última hora solo en el salón, con la mirada perdida.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel queda solo y sin atención.",
+              "explicacion": "Con autolesiones recientes no se le deja solo."
+            },
+            {
+              "texto": "No lo dejo solo: salud y protección hoy.",
+              "puntos": 15,
+              "respuesta": [
+                {
+                  "quien": "samuel",
+                  "texto": "¿Entonces hoy no tengo que volver a la casa?",
+                  "condicion": ""
+                },
+                {
+                  "quien": "jugador",
+                  "texto": "Hoy vamos a estar contigo y vamos a buscar un lugar seguro.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "Samuel queda protegido hoy.",
+              "explicacion": "Salud y protección el mismo día, pensando también en sus hermanos."
+            },
+            {
+              "texto": "Que lo recoja la abuela; ruta el lunes.",
+              "puntos": 8,
+              "respuesta": [
+                {
+                  "quien": "narrador",
+                  "texto": "Samuel se va con su abuela. En la casa, el padrastro está esperando.",
+                  "condicion": ""
+                }
+              ],
+              "reaccion": "El riesgo sigue todo el fin de semana.",
+              "explicacion": "La abuela vive en la misma casa; esperar lo deja expuesto."
+            }
+          ]
+        }
+      ],
+      "planPregunta": "Elige 3 acciones para el seguimiento de Samuel.",
+      "planMaximo": 3,
+      "plan": [
+        {
+          "texto": "Evitar que repita su relato",
+          "pertinente": true,
+          "explicacion": "Evita revictimizarlo."
+        },
+        {
+          "texto": "Contar el caso en reunión de padres",
+          "pertinente": false,
+          "explicacion": "Expone a Samuel."
+        },
+        {
+          "texto": "Verificar la seguridad de sus hermanos",
+          "pertinente": true,
+          "explicacion": "También pueden estar en riesgo."
+        },
+        {
+          "texto": "Pedirle que escriba todo lo que pasó",
+          "pertinente": false,
+          "explicacion": "Puede revictimizarlo."
+        },
+        {
+          "texto": "Medidas del colegio contra el acoso",
+          "pertinente": true,
+          "explicacion": "Es responsabilidad del colegio."
+        },
+        {
+          "texto": "Contactar a la mamá fuera de su horario",
+          "pertinente": true,
+          "explicacion": "Sus turnos le impidieron venir."
+        }
+      ],
+      "cierreProtector": "Samuel no salió solo. Salud lo atendió y protección definió con quién estará seguro.",
+      "cierreParcial": "Samuel recibió atención, pero hubo demoras o desconfianza.",
+      "cierreRiesgo": "Samuel salió sin protección. El riesgo siguió ese día."
+    }
+  ]
+}
